@@ -5,41 +5,43 @@ Current GitHub Pages address: https://undead36355.github.io/hetero-genesis-site/
 
 The public domain is served by the existing Tencent Cloud Nginx host. GitHub stores the source and also has a separate Pages mirror. Static HTML, CSS and JavaScript; no build framework or account system. Do not change DNS to deploy this source.
 
-## Studio site · 2026-11-11
+## Studio site · 2026-12-31
 
-- `/` is the redesigned Tianyang Studio portal: a full-bleed ocean hero, warm paper works section, two game entries, studio profile and contact links. Chinese / English, responsive menu, optional water particles and reduced-motion support. Local fonts; no external font CDN.
-- `/hetero-genesis.html` is the preserved HG1 landing page (formerly `/index.html`). Its V3 art, media, five-language system and demo atlas are retained. Demo availability is corrected in all five languages, and the demo button opens Steam app 5446350. The full game (5014650) is still upcoming.
-- `/hg2.html` is the Hetero-Genesis 2 development page. It uses real screenshots copied from `F:/package/hetero-genesis-2/docs/baseline` and `Logs/`, and milestone text from the project handoff. No release date, price or fabricated progress is published.
-- `CNAME` and `.zcodeignore` are unrelated untracked local files and remain untouched. Tencent hosts the public domain; `/privacy/` and existing policy routes must be preserved during deployment. The footer retains 闽ICP备2026043421号-1.
-- `sitemap.xml`, `robots.txt`, canonical and OG URLs use `https://tianyangstudio.cn` as the base.
+- The home page features both games and links to the studio, communities and press contact. Home and HG2 support Chinese and English. The HG1 page retains its five languages, free demo, gameplay footage and searchable atlas.
+- [Hetero-Genesis 2](https://store.steampowered.com/app/5824250/) is in development. [Hetero-Genesis](https://store.steampowered.com/app/5014650/) is released. The free demo is app 5446350.
+- The domain's privacy pages are managed separately. Keep the canonical policy link, studio contact and 闽ICP备2026043421号-1. Leave the local CNAME and .zcodeignore untouched.
+- Preview with `python -m http.server 8080 --bind 127.0.0.1` in the site checkout, then open http://127.0.0.1:8080/. The atlas and clips use HTTP.
 
-Local preview: run `python -m http.server 8080` in this checkout and open `http://localhost:8080/`. JSON-driven HG1 sections require HTTP, not `file://`.
+## Visuals and interactions
 
-## Living-current motion · 2026-11-11
+All three pages load `assets/studio/sea.js`. A WebGL 2 layer refracts the original backdrop, adds drifting particles and responds to touches and pointer movement. A static image remains when graphics are unavailable. The renderer pauses offscreen, on a hidden tab or behind a dialog. The motion button respects the system's reduced-motion preference at startup and saves the visitor's choice. Home and HG2 use `assets/studio/portal.css` and `portal.js`.
 
-All three pages use `assets/motion.css` and `assets/motion.js`: image-based WebGL water refraction, pointer/click ripples, animated caustic light, native-scroll parallax, entrance reveals, hovering media cards and a shared localized motion control. The studio and HG2 pages include an interactive, procedurally drawn organic mesh; the HG2 hero has a decorative rotating anatomy motif. These visualizations are website artwork, not additional game features or promised gameplay.
+The HG2 poster and trailer links open the [official Bilibili player](https://www.bilibili.com/video/BV1fhCUztE37). The iframe is created on demand with autoplay disabled and removed on close. The direct link remains available even if the iframe fails. No HG2 video file is hosted here.
 
-The implementation uses local assets and browser APIs, with no new runtime framework or external font dependency. Canvas work stops when offscreen or the page is hidden; resolution is capped, with a lower touch-device budget. Reduced-motion and the saved motion-off setting provide a readable static state. Existing localized content, media controls, policy links and release statuses are retained.
+HG2 web images were exported from the following project materials.
 
-Visual references inspected: [Lusion](https://lusion.co/) for interactive visual composition and [Kojima Productions](https://www.kojimaproductions.jp/en) for game-first cinematic presentation. No reference-site code or media is included.
+- Steam capsule v2 from `MediaVault/03_steam_store_stills/steam-capsules-v2-en/`, including separate deep-sea and Cuttle Spindle layers.
+- Six evolved specimens from the 2026-12-31 in-engine captures in `Logs/M-Panthalassa/renaissance/round1-full/loop/alpha/`. WebP filenames retain the original frame numbers. Labels refer to their starting species.
+- Gameplay from `Recordings/HG2-Steam-20261217/02-Screenshots/` and staged engine studies from `MediaVault/02_qa_bug_and_before_after/v-vital-sea-v6/`. Captions distinguish them.
+- Self-hosted Cinzel and Noto Serif SC subsets use the SIL Open Font License. The license files are in `assets/studio/`.
 
-## V3 refresh · 2026-10-14
+## HG1 media history · 2026-10-14
 
 - V3 copper-red octopus key art, ocean background and social preview image.
 - A 100-second gameplay trailer with manual playback, and eight silent loops covering species, mounting, melee, ranged fire, suction arms, mutation, later waves and boss weakpoints.
 - Nine V3 screenshots with thumbnail selection, accessible image dialog and Escape close.
 - English, Simplified Chinese, Traditional Chinese, Japanese and Korean, with saved language preference and optional `?lang=schinese` (or the other language keys).
-- Demo contents: three default species plus unlockable hermit crab, ten waves, 38 organs and 18 synergies. The free demo is now publicly available (verified with Steam public app details on 2026-11-11). The full game is upcoming.
+- The October atlas contained 38 organs. The live demo atlas now covers 41 organs, 18 synergies, three starting species and the unlockable hermit crab.
 - Collapsible demo atlas with localized search. It uses the demo allowlist and public descriptions, without dated numeric balance stats or old species artwork.
-- Steam wishlist CTAs carry source-specific UTM parameters. Steam community, public contact email, X and privacy policy links remain available.
+- Steam store links carry source-specific UTM parameters. Steam community, public contact email, X and privacy policy links remain available.
 
-The gameplay clips show the PC game, not an assertion that every item in the footage is obtainable in the demo. The page states this distinction. No final-game release date, price, mobile launch or unverified platform feature is promised.
+The gameplay clips show the PC game, not an assertion that every item in the footage is obtainable in the demo. The page states this distinction.
 
 ## Files
 
 - `index.html`, `assets/studio/portal.css`, `assets/studio/portal.js`: studio portal and shared shell.
 - `hetero-genesis.html`, `assets/site.css`, `assets/site.js`: HG1 page, five-language UI and interactions.
-- `hg2.html`, `assets/hg2/`: HG2 development page with real screenshots and a click-to-enlarge viewer.
+- `hg2.html`, `assets/hg2/`: HG2 development page with an interactive specimen collection, Bilibili trailer and a gallery of development screenshots and staged scenes.
 - `assets/v3/`: selected public images, web video encodes, localized V3 copy and demo atlas. `manifest.json` records sources and sizes.
 - `tools/prepare_v3_assets.py`: export approved media from the issuance workspace; does not modify or run the game project.
 - `local/`: ignored browser-review screenshots and results. Not deployed or committed.

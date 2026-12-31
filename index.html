@@ -1,35 +1,154 @@
 <!doctype html>
-<html lang="en" data-lang="en" data-title-en="Tianyang Studio — Independent game studio" data-title-zh="天阳工作室 — 独立游戏工作室" data-desc-en="Tianyang Studio is the independent studio behind Hetero-Genesis and Hetero-Genesis 2: deep-sea worlds, living bodies, and systems you can see." data-desc-zh="天阳工作室是《异构进化》与《异构进化 2》的独立游戏工作室，专注深海世界、活体构筑与看得见的系统。">
+<html lang="zh-CN" data-lang="zh" data-title-zh="天阳工作室 — 独立游戏工作室" data-title-en="Tianyang Studio — Independent Games">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Tianyang Studio — Independent game studio</title>
-<meta name="description" content="Tianyang Studio is the independent studio behind Hetero-Genesis and Hetero-Genesis 2: deep-sea worlds, living bodies, and systems you can see.">
-<link rel="canonical" href="https://tianyangstudio.cn/">
-<link rel="icon" href="assets/img/app-icon-180.png">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Tianyang Studio">
-<meta property="og:title" content="Tianyang Studio — Living worlds, made by hand">
-<meta property="og:description" content="The independent studio behind Hetero-Genesis and Hetero-Genesis 2.">
-<meta property="og:url" content="https://tianyangstudio.cn/">
-<meta property="og:image" content="https://tianyangstudio.cn/assets/v3/library_hero_3840x1240.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:site" content="@TianyangStudio">
-<meta name="twitter:title" content="Tianyang Studio — Living worlds, made by hand">
-<meta name="twitter:description" content="The independent studio behind Hetero-Genesis and Hetero-Genesis 2.">
-<meta name="twitter:image" content="https://tianyangstudio.cn/assets/v3/library_hero_3840x1240.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Tianyang Studio","alternateName":"天阳工作室","url":"https://tianyangstudio.cn/","email":"qianxi36355@gmail.com","sameAs":["https://x.com/TianyangStudio"],"owns":{"@type":"VideoGame","name":"Hetero-Genesis","url":"https://store.steampowered.com/app/5014650/"}}</script>
-<script>try{var s=localStorage.getItem('tys-language');document.documentElement.dataset.lang=(s==='zh'||s==='en')?s:((navigator.language||'').toLowerCase().indexOf('zh')===0?'zh':'en');}catch(e){document.documentElement.dataset.lang='en';}</script>
-<link rel="stylesheet" href="assets/studio/portal.css?v=20261111"><script defer src="assets/studio/portal.js?v=20261111m1"></script>
-<link rel="stylesheet" href="assets/motion.css?v=20261111m1"><script defer src="assets/motion.js?v=20261111m1"></script></head>
-<body data-world="studio" class="portal-home"><a class="portal-skip" href="#main"><span class="zh">跳到正文</span><span class="en">Skip to content</span></a><header class="masthead"><a class="studio-brand" href="./" aria-label="天阳工作室 Tianyang Studio"><svg class="studio-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true"><circle cx="20" cy="20" r="8" stroke="currentColor"/><path d="M20 1v7m0 24v7M1 20h7m24 0h7M6.6 6.6l5 5m16.8 16.8 5 5M6.6 33.4l5-5m16.8-16.8 5-5" stroke="currentColor"/><circle cx="20" cy="20" r="3" fill="currentColor"/></svg><span class="brand-type"><b>TIANYANG</b><small>STUDIO · 天阳工作室</small></span></a><nav id="portalNav" aria-label="主导航 Main navigation"><a href="#works"><span class="zh">作品</span><span class="en">Works</span></a><a href="#studio"><span class="zh">工作室</span><span class="en">Studio</span></a><a href="#contact"><span class="zh">联系</span><span class="en">Contact</span></a></nav><button class="language-button" id="portalLanguage" type="button"><span class="zh">EN</span><span class="en">中文</span></button><button class="mobile-nav" aria-controls="portalNav" aria-expanded="false" type="button"><span class="zh">菜单</span><span class="en">Menu</span></button></header>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Tianyang Studio — Independent Games</title>
+  <meta name="description" content="Explore Hetero-Genesis 2 and Hetero-Genesis, the deep-sea games of Tianyang Studio.">
+  <link rel="canonical" href="https://tianyangstudio.cn/">
+  <link rel="icon" href="assets/studio/sun.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#06191e">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Tianyang Studio">
+  <meta property="og:title" content="Tianyang Studio — Independent Games">
+  <meta property="og:description" content="Explore Hetero-Genesis 2 and Hetero-Genesis, the deep-sea games of Tianyang Studio.">
+  <meta property="og:url" content="https://tianyangstudio.cn/">
+  <meta property="og:image" content="https://tianyangstudio.cn/assets/hg2/key-art.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@TianyangStudio">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Tianyang Studio","alternateName":"天阳工作室","url":"https://tianyangstudio.cn/","email":"qianxi36355@gmail.com","sameAs":["https://x.com/TianyangStudio"],"owns":[{"@type":"VideoGame","name":"Hetero-Genesis 2","url":"https://tianyangstudio.cn/hg2.html"},{"@type":"VideoGame","name":"Hetero-Genesis","url":"https://tianyangstudio.cn/hetero-genesis.html"}]}</script>
+  <script>
+    const root = document.documentElement;
+    let language = navigator.language.toLowerCase().startsWith('zh') ? 'zh' : 'en';
+    try { language = localStorage.getItem('tys-language') || language; } catch {}
+    root.dataset.lang = language === 'en' ? 'en' : 'zh';
+    root.lang = root.dataset.lang === 'zh' ? 'zh-CN' : 'en';
+    document.title = root.lang === 'en' ? root.dataset.titleEn : root.dataset.titleZh;
+  </script>
+  <link rel="preload" href="assets/studio/cinzel.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/studio/portal.css?v=20261231">
+  <script defer src="assets/studio/portal.js?v=20261231"></script>
+  <script defer src="assets/studio/sea.js?v=20261231"></script>
+</head>
+<body class="studio">
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12h19m-7-7 7 7-7 7"/></symbol>
+  <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path d="M7.5 4.5v15l12-7.5Z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="steam" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M.7 10.7a11.4 11.4 0 1 1 .4 4.4l4.5 1.8a3.3 3.3 0 0 0 6.6-.3l4.7-3.4a4.5 4.5 0 1 0-4.9-4.5L8.8 13a3.4 3.4 0 0 0-1.9.6zm15.9 1.1a3.1 3.1 0 1 0 0-6.2 3.1 3.1 0 1 0 0 6.2zm0-.8a2.3 2.3 0 1 0 0-4.6 2.3 2.3 0 1 0 0 4.6zM6.8 17.3l1.5.6a1.8 1.8 0 0 0 1.4-3.4l-1.6-.6a2.5 2.5 0 1 1-1.3 3.4z"/></symbol>
+  <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M2.5 12h19"/></symbol>
+  <symbol id="waves" viewBox="0 0 24 24"><path d="M2 7q3-3 7 0t7 0 6 0M2 12q3-3 7 0t7 0 6 0M2 17q3-3 7 0t7 0 6 0"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+  <symbol id="expand" viewBox="0 0 24 24"><path d="M3 10V3h7m4 0h7v7m0 4v7h-7m-4 0H3v-7"/></symbol>
+</svg>
+<a href="#main" class="skip"><span class="zh">跳到正文</span><span class="en">Skip to content</span></a>
+<header>
+  <div class="bar">
+    <a class="brand" href="./" aria-label="天阳工作室 Tianyang Studio"><img src="assets/studio/sun.svg" width="48" height="48" alt=""><span>TIANYANG<small>STUDIO</small></span></a>
+    <nav id="links" aria-label="导航 / Navigation">
+      <a href="#home"><span class="zh">首页</span><span class="en">Home</span></a>
+      <a href="#works"><span class="zh">游戏作品</span><span class="en">Games</span></a>
+      <a href="#studio"><span class="zh">工作室</span><span class="en">Studio</span></a>
+      <a href="#contact"><span class="zh">联系我们</span><span class="en">Contact</span></a>
+    </nav>
+    <div class="settings">
+      <button id="language" type="button"><svg class="icon " aria-hidden="true"><use href="#globe"/></svg><span class="zh">EN</span><span class="en">中文</span></button>
+      <button id="motion" type="button" aria-label="动效 / Motion"><svg class="icon " aria-hidden="true"><use href="#waves"/></svg></button>
+      <button id="menu" type="button" aria-controls="links" aria-expanded="false" aria-label="菜单 / Menu"><i></i><i></i></button>
+    </div>
+  </div>
+</header>
 <main id="main">
-<section class="portal-hero fx-stage" aria-labelledby="heroTitle"><div class="hero-backdrop"><img src="assets/v3/library_hero_3840x1240.jpg" width="3840" height="1240" alt="" fetchpriority="high"></div><div class="hero-grain" aria-hidden="true"></div><canvas class="fx-field" aria-hidden="true"></canvas><div class="fx-beams" aria-hidden="true"></div><div class="fx-rings" aria-hidden="true"><i></i><i></i><i></i></div><div class="fx-vignette" aria-hidden="true"></div><div class="fx-coordinates" aria-hidden="true"><span>01 / INTO THE UNKNOWN</span><span>TIANYANG / LIVING WORLDS</span></div>
-<div class="container hero-content"><p class="eyeline"><span class="zh">天阳工作室 / 独立游戏</span><span class="en">Tianyang Studio / Independent games</span></p><h1 id="heroTitle"><span class="zh">从一具身体，<br>到一片<em>活着的海洋。</em></span><span class="en">A body of your own.<br>An ocean <em>of possibility.</em></span></h1><p class="hero-description"><span class="zh">我们在深海中创造游戏。把生物的身体交给你，把生存的答案留给每一次构筑与探索。</span><span class="en">We make games in the deep. Shape a living body, find your own way to survive, and see what grows from each new idea.</span></p><div class="hero-actions"><a class="pill-link" href="#works"><span class="zh">探索我们的作品</span><span class="en">Explore our games</span><span class="arrow" aria-hidden="true">↓</span></a><a class="plain-link" href="#studio"><span class="zh">关于工作室</span><span class="en">Meet the studio</span> <span aria-hidden="true">↗</span></a></div></div>
-<div class="hero-bottom"><div class="hero-signoff"><strong>Made to evolve.</strong><span>INDEPENDENT WORLDS, FROM THE INSIDE OUT.</span></div><a class="spotlight" href="https://store.steampowered.com/app/5446350/" target="_blank" rel="noopener"><img src="assets/v3/main_capsule_1232x706.png" alt="异构进化 Hetero-Genesis" width="1232" height="706"><span><small><span class="zh">现已开放 · 免费 DEMO</span><span class="en">AVAILABLE NOW · FREE DEMO</span></small><b><span class="zh">异构进化 · 开始第一次下潜</span><span class="en">Hetero-Genesis · Take your first dive</span></b></span><span class="spotlight-arrow" aria-hidden="true">↗</span></a></div><span class="hero-scroll-label" aria-hidden="true">SCROLL TO EXPLORE — 01</span></section>
-<div class="fx-ticker" aria-hidden="true"><div class="fx-ticker-track"><span>TIANYANG STUDIO <b>✳</b> INDEPENDENT BY NATURE <b>✳</b> MADE TO EVOLVE <b>✳</b></span><span>TIANYANG STUDIO <b>✳</b> INDEPENDENT BY NATURE <b>✳</b> MADE TO EVOLVE <b>✳</b></span><span>TIANYANG STUDIO <b>✳</b> INDEPENDENT BY NATURE <b>✳</b> MADE TO EVOLVE <b>✳</b></span><span>TIANYANG STUDIO <b>✳</b> INDEPENDENT BY NATURE <b>✳</b> MADE TO EVOLVE <b>✳</b></span></div></div><section class="works-section" id="works"><div class="container"><div class="section-top reveal"><div><p class="eyeline">01 / <span class="zh">作品</span><span class="en">Selected works</span></p><h2><span class="zh">不同的世界，<br>同样的好奇心。</span><span class="en">Different worlds.<br>The same curiosity.</span></h2></div><p><span class="zh">从深海战斗到身体构筑，我们让想象变成可以亲手探索的系统。选择一款作品，开始了解它。</span><span class="en">From deep-sea combat to living construction, we turn curiosity into systems you can explore. Find a world to dive into.</span></p></div>
-<div class="work-grid"><article class="game-card reveal"><a class="game-media" href="hetero-genesis.html"><img src="assets/v3/main_capsule_1232x706.png" width="1232" height="706" alt="异构进化：铜红色章鱼与嫁接器官" loading="lazy"><span class="media-label">01 / ACTION ROGUELITE</span><span class="media-open" aria-hidden="true">↗</span></a><div class="card-topline"><span>PC · WINDOWS</span><span class="availability"><span class="zh">DEMO 已开放</span><span class="en">DEMO AVAILABLE</span></span></div><h3><a href="hetero-genesis.html"><span class="zh">异构进化</span><span class="en">Hetero-Genesis</span></a><small><span class="zh">HETERO-GENESIS / 深海动作 ROGUELITE</span><span class="en">异构进化 / DEEP-SEA ACTION ROGUELITE</span></small></h3><p class="summary"><span class="zh">器官就是你的武器，身体就是你的构筑。嫁接、战斗、演化，在一波波敌人与 Boss 之间，长出自己的生存方式。</span><span class="en">Your organs are your weapons. Your body is your build. Graft, fight and evolve through waves and bosses, shaping your own way to survive.</span></p><div class="card-actions"><a href="hetero-genesis.html"><span class="zh">探索作品</span><span class="en">Explore the game</span> ↗</a><a href="https://store.steampowered.com/app/5446350/" target="_blank" rel="noopener"><span class="zh">免费试玩</span><span class="en">Play the free demo</span> ↗</a><button type="button" data-trailer="assets/v3/trailer.mp4"><span class="zh">观看预告片</span><span class="en">Watch the trailer</span> ▷</button></div></article>
-<article class="game-card reveal"><a class="game-media" href="hg2.html"><img src="assets/hg2/hero-ocean.jpg" width="1600" height="900" alt="异构进化 2 当前样片的海域实机画面" loading="lazy"><span class="media-label">02 / OCEAN EXPLORATION</span><span class="media-open" aria-hidden="true">↗</span></a><div class="card-topline"><span>PC · WINDOWS</span><span class="availability dev"><span class="zh">开发中</span><span class="en">IN DEVELOPMENT</span></span></div><h3><a href="hg2.html"><span class="zh">异构进化 2</span><span class="en">Hetero-Genesis 2</span></a><small><span class="zh">HETERO-GENESIS 2 / 身体构筑与海域探索</span><span class="en">异构进化 2 / BUILD A BODY. EXPLORE AN OCEAN.</span></small></h3><p class="summary"><span class="zh">亲手绘制身体，连接器官与供给网络。从浅湾到深海，让一个物种学会在海洋中生存、繁衍与迁徙。</span><span class="en">Draw a body. Connect its organs and supply networks. From shallow bays to the deep, guide a species through survival, reproduction and migration.</span></p><div class="card-actions"><a href="hg2.html"><span class="zh">查看开发进度</span><span class="en">See the development</span> ↗</a><a href="hg2.html#screens"><span class="zh">浏览实机画面</span><span class="en">View the screenshots</span> ↗</a></div></article></div>
-<p class="work-footnote"><span><span class="zh">《异构进化》免费 Demo 已在 Steam 开放，完整版尚未发行。</span><span class="en">Hetero-Genesis has a free demo on Steam. The full game is upcoming.</span></span><a href="https://store.steampowered.com/app/5014650/" target="_blank" rel="noopener"><span class="zh">将完整版加入愿望单</span><span class="en">Wishlist the full game</span> ↗</a></p></div></section>
-<section class="studio-section" id="studio"><svg class="studio-orbit" viewBox="0 0 600 600" aria-hidden="true"><circle cx="300" cy="300" r="280"/><circle cx="300" cy="300" r="220"/><circle cx="300" cy="300" r="160"/><circle cx="300" cy="300" r="100"/><circle cx="300" cy="300" r="40"/></svg><div class="container studio-layout"><div class="studio-copy reveal"><p class="eyeline">02 / <span class="zh">工作室</span><span class="en">The studio</span></p><h2><span class="zh">小小的工作室，<br>向未知的深处。</span><span class="en">A small studio.<br>A deeper kind<br>of exploration.</span></h2><p><span class="zh">天阳工作室专注独立游戏。我们的创作从一个问题开始：如果身体不只是角色的外形，而是你亲手搭建的一套生命系统，会发生什么？</span><span class="en">Tianyang Studio makes independent games. We start with a question: what if a body were more than a character’s shape — what if it were a living system you could build yourself?</span></p><div class="studio-mini"><span>TIANYANG STUDIO</span><span>BODIES &amp; OCEANS</span></div></div><div class="reveal"><div class="approach-item"><span class="number">01</span><div><h3><span class="zh">身体，是玩法的起点。</span><span class="en">The body comes first.</span></h3><p><span class="zh">形态、器官与连接共同改变行动方式。每次构筑，都在回答一个新的生存问题。</span><span class="en">Shape, organs and connections change how you play. Each build is a new answer to the question of survival.</span></p></div></div><div class="approach-item"><span class="number">02</span><div><h3><span class="zh">系统，要能被看见。</span><span class="en">Systems you can see.</span></h3><p><span class="zh">让空间、接触与供给呈现在身体上，让选择产生清晰可读的变化。</span><span class="en">Space, contact and supply show up in the body itself, so your decisions make a visible difference.</span></p></div></div><div class="approach-item"><span class="number">03</span><div><h3><span class="zh">海洋，不只是背景。</span><span class="en">An ocean that answers.</span></h3><p><span class="zh">把光照、地形和生态放进探索，让每次下潜都有值得观察、尝试与适应的事。</span><span class="en">Light, terrain and ecology shape exploration. Every dive gives you something to observe, try and adapt to.</span></p></div></div></div><div class="fx-specimen"><canvas role="img" aria-label="缓慢旋转、可切换形态的生物网格 / Rotating organic mesh with two shapes"></canvas><div class="fx-specimen-footer"><span>FORM / FLOW / LIFE</span><div class="fx-specimen-controls"><button type="button" data-form="0" aria-pressed="true"><span class="zh">聚合</span><span class="en">Gather</span></button><button type="button" data-form="1" aria-pressed="false"><span class="zh">延展</span><span class="en">Extend</span></button></div></div></div></div></section>
-<section class="contact-section" id="contact"><div class="container contact-layout"><div class="contact-copy reveal"><p class="eyeline">03 / <span class="zh">联系</span><span class="en">Contact</span></p><h2><span class="zh">聊聊你的<br>下一次下潜。</span><span class="en">Tell us about<br>your next dive.</span></h2><p><span class="zh">游戏反馈、媒体报道或合作咨询，欢迎写信。也可以到社区分享你的奇异构筑。</span><span class="en">For game feedback, press and collaboration, write to us. Or share your unusual build with the community.</span></p></div><div class="contact-list reveal"><a href="mailto:qianxi36355@gmail.com"><div><small><span class="zh">邮箱 / 媒体与合作</span><span class="en">EMAIL / PRESS & COLLABORATION</span></small>qianxi36355@gmail.com</div><span aria-hidden="true">↗</span></a><a href="https://x.com/TianyangStudio" target="_blank" rel="noopener"><div><small><span class="zh">工作室动态</span><span class="en">STUDIO UPDATES</span></small>X / @TianyangStudio</div><span aria-hidden="true">↗</span></a><a href="https://steamcommunity.com/app/5014650/discussions/" target="_blank" rel="noopener"><div><small><span class="zh">交流 / 游戏反馈</span><span class="en">DISCUSSION / GAME FEEDBACK</span></small><span class="zh">异构进化 · Steam 社区</span><span class="en">Hetero-Genesis / Steam community</span></div><span aria-hidden="true">↗</span></a></div></div></section>
-</main><footer class="portal-footer"><div class="footer-main"><span>© 2026 Tianyang Studio · 天阳工作室</span><span>INDEPENDENT GAMES · BODIES &amp; OCEANS</span></div><div class="footer-legal"><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">闽ICP备2026043421号-1</a><a href="https://tianyangstudio.cn/privacy/"><span class="zh">隐私政策</span><span class="en">Privacy policy</span></a><a href="./"><span class="zh">工作室首页</span><span class="en">Studio home</span></a></div></footer><div class="motion-setting"><button class="motion-button" id="motionToggle" type="button" aria-pressed="false"><span class="zh">水流动效</span><span class="en">Water motion</span> ≋</button></div><dialog class="media-dialog" id="mediaDialog" aria-labelledby="mediaTitle"><div class="dialog-bar"><span id="mediaTitle">TIANYANG STUDIO / <span class="zh">作品影像</span><span class="en">Game footage</span></span><button class="dialog-close" type="button" aria-label="关闭 Close">×</button></div><video controls playsinline preload="none" poster="assets/v3/trailer-poster.jpg" hidden></video><img alt="" hidden><p><span class="zh">游戏实机画面。开发中的内容与界面可能调整。</span><span class="en">Captured from the game. Content and interface may change during development.</span></p></dialog></body></html>
+<div class="sea" id="home"><img class="sea-bg" src="assets/hg2/abyss.webp" alt="" fetchpriority="high"><canvas class="sea-water" aria-hidden="true" hidden></canvas><div class="shading"></div>
+  <div class="showcase" aria-label="精选游戏 / Featured games" aria-roledescription="carousel">
+    <section class="slide sequel">
+      <div class="specimen">
+        <div class="dial" aria-hidden="true"></div>
+        <div class="float"><img src="assets/hg2/spindle.webp" width="1264" height="659" alt="翼膜梭体解剖图 / Cuttle Spindle cutaway" fetchpriority="high"></div>
+        <a class="callout" href="hg2.html#species"><span class="pin">+</span><span class="zh">翼膜梭体</span><span class="en">Cuttle Spindle</span><svg class="icon " aria-hidden="true"><use href="#out"/></svg></a>
+      </div>
+      <div class="copy">
+        <p class="tag"><span class="zh">开发中</span><span class="en">In development</span> <i></i> PC &nbsp;/&nbsp; Steam</p>
+        <h1><span class="zh">异构进化</span><span class="en">Hetero-<br>Genesis</span> <em>2</em></h1><div class="subtitle zh">Hetero-Genesis 2</div>
+        <p class="blurb"><span class="zh">亲手绘制身体，连接器官。带着一代代演化的生命，<br>探索一片不断变化的深海。</span><span class="en">Draw a body. Connect its organs. Return to a changing ocean with each new generation.</span></p>
+        <div class="actions"><a class="button" href="hg2.html"><span class="zh">了解游戏</span><span class="en">Explore game</span><svg class="icon " aria-hidden="true"><use href="#arrow"/></svg></a><a class="trailer" data-film href="https://www.bilibili.com/video/BV1fhCUztE37" target="_blank" rel="noopener"><span class="play"><svg class="icon " aria-hidden="true"><use href="#play"/></svg></span><span class="zh">观看宣传片</span><span class="en">Watch trailer</span></a></div>
+      </div>
+      <a class="corner" href="https://store.steampowered.com/app/5824250/?utm_source=official_site&amp;utm_medium=web&amp;utm_content=studio" target="_blank" rel="noopener"><svg class="icon " aria-hidden="true"><use href="#steam"/></svg><span class="zh">加入 Steam 愿望单</span><span class="en">Wishlist on Steam</span><svg class="icon " aria-hidden="true"><use href="#out"/></svg></a>
+    </section>
+    <section class="slide original" hidden>
+      <img class="copper" src="assets/hg1/octopus.webp" alt="异构进化 / Hetero-Genesis" loading="lazy">
+      <div class="copy">
+        <p class="tag"><span class="zh">现已发售</span><span class="en">Available now</span> <i></i> PC &nbsp;/&nbsp; Steam</p>
+        <h2><span class="zh">异构进化</span><span class="en">Hetero-<br>Genesis</span></h2><div class="subtitle zh">Hetero-Genesis</div>
+        <p class="blurb"><span class="zh">把掠来的器官嫁接到身上，在一波波围猎中杀出一条生路。下一次进化，由你决定。</span><span class="en">Graft organs onto your body and fight through waves of deep-sea predators. Choose how to evolve between encounters.</span></p>
+        <div class="actions"><a class="button" href="hetero-genesis.html"><span class="zh">了解游戏</span><span class="en">Explore game</span><svg class="icon " aria-hidden="true"><use href="#arrow"/></svg></a><a class="trailer" href="hetero-genesis.html#trailer"><span class="play"><svg class="icon " aria-hidden="true"><use href="#play"/></svg></span><span class="zh">观看预告片</span><span class="en">Watch trailer</span></a></div>
+      </div>
+      <a class="corner" href="https://store.steampowered.com/app/5014650/?utm_source=official_site&amp;utm_medium=web&amp;utm_content=studio" target="_blank" rel="noopener"><svg class="icon " aria-hidden="true"><use href="#steam"/></svg><span class="zh">在 Steam 上查看</span><span class="en">View on Steam</span><svg class="icon " aria-hidden="true"><use href="#out"/></svg></a>
+    </section>
+    <div class="pager">
+      <button type="button" class="round prev" aria-label="上一款游戏 / Previous game"><svg class="icon " aria-hidden="true"><use href="#arrow"/></svg></button><button type="button" class="round next" aria-label="下一款游戏 / Next game"><svg class="icon " aria-hidden="true"><use href="#arrow"/></svg></button>
+      <div class="count" aria-live="polite"><b>01</b><i></i>02</div>
+    </div>
+    <a class="down" href="#works"><span class="zh">向下探索</span><span class="en">Scroll to explore</span><svg class="icon " aria-hidden="true"><use href="#arrow"/></svg></a>
+  </div>
+</div>
+
+<section class="wrap chapter" id="works">
+  <p class="kicker">01 &nbsp; / &nbsp; <span class="zh">独立游戏</span><span class="en">Selected works</span></p>
+  <h2><span class="zh">游戏作品</span><span class="en">Our games</span></h2>
+  <div class="games">
+    <article>
+      <a class="art film-art" data-film href="https://www.bilibili.com/video/BV1fhCUztE37" target="_blank" rel="noopener"><img src="assets/hg2/cover.webp" width="1232" height="706" alt="异构进化 2 / Hetero-Genesis 2" loading="lazy"><span class="play"><svg class="icon " aria-hidden="true"><use href="#play"/></svg></span><span class="film-label"><span class="zh">观看宣传片</span><span class="en">Watch trailer</span></span></a>
+      <p class="meta"><span class="zh">开发中 · 深海探索与演化</span><span class="en">In development · Ocean exploration</span></p>
+      <h3><a href="hg2.html"><span class="zh">异构进化 2</span><span class="en">Hetero-Genesis 2</span></a></h3>
+      <p><span class="zh">在工作台上画出身体，接通器官，潜入六大相连的海域。带着下一代故地重游，曾经挡住你的礁隙也许已经有了出路。</span><span class="en">Design a creature and explore six connected ocean regions. A narrow passage that stopped you on your first dive might be wide enough for your descendants.</span></p>
+      <div class="row"><a class="under" href="https://store.steampowered.com/app/5824250/?utm_source=official_site&amp;utm_medium=web&amp;utm_content=studio" target="_blank" rel="noopener"><svg class="icon " aria-hidden="true"><use href="#steam"/></svg><span class="zh">加入 Steam 愿望单</span><span class="en">Wishlist on Steam</span><svg class="icon " aria-hidden="true"><use href="#out"/></svg></a><a href="hg2.html#screens"><span class="zh">游戏画面</span><span class="en">Gallery</span><svg class="icon " aria-hidden="true"><use href="#arrow"/></svg></a></div>
+    </article>
+    <article>
+      <a class="art first-game" href="hetero-genesis.html"><img src="assets/hg1/octopus.webp" alt="异构进化 / Hetero-Genesis" loading="lazy"><span class="round"><svg class="icon " aria-hidden="true"><use href="#arrow"/></svg></span></a>
+      <p class="meta"><span class="zh">已发售 · 深海动作 Roguelite</span><span class="en">Out now · Action roguelite</span></p>
+      <h3><a href="hetero-genesis.html"><span class="zh">异构进化</span><span class="en">Hetero-Genesis</span></a></h3>
+      <p><span class="zh">用触腕卷住近处的猎物，或在远处发射毒刺。选择不同的嫁接组合，迎战深海巨兽。</span><span class="en">Catch prey in your tentacles or send a volley of spines across the water. Try different combinations of organs against the giants of the deep.</span></p>
+      <div class="row"><a class="under" href="https://store.steampowered.com/app/5446350/?utm_source=official_site&amp;utm_medium=web&amp;utm_content=studio" target="_blank" rel="noopener"><svg class="icon " aria-hidden="true"><use href="#steam"/></svg><span class="zh">免费试玩</span><span class="en">Play free demo</span><svg class="icon " aria-hidden="true"><use href="#out"/></svg></a><a href="hetero-genesis.html#atlas"><span class="zh">试玩版图鉴</span><span class="en">Demo atlas</span><svg class="icon " aria-hidden="true"><use href="#arrow"/></svg></a></div>
+    </article>
+  </div>
+</section>
+
+<section id="studio" class="study">
+  <div class="wrap split chapter">
+    <div><p class="kicker">02 &nbsp; / &nbsp; <span class="zh">关于我们</span><span class="en">The studio</span></p>
+      <h2><span class="zh">天阳工作室</span><span class="en">Tianyang Studio</span></h2>
+      <p><span class="zh">我们是一家独立游戏工作室。《异构进化》系列从一个问题开始。如果玩家能亲手决定身体的形状、器官的位置，甚至养分流向哪里，他们会造出怎样的生命？</span><span class="en">We’re an independent game studio. Hetero-Genesis grew out of a question. What would players create if they could decide the shape of a body, where each organ sits and even where its nutrients go?</span></p>
+      <p><span class="zh">我们把自然史画册里的解剖细节带进游戏。透过半透明的体膜，你能看见自己接好的管线，也能看出一处小小的改动如何改变游姿。</span><span class="en">Our games draw on the detail of natural history illustrations. Look through a translucent membrane to trace a connection you made, then see how one small change alters the way you swim.</span></p>
+    </div>
+    <a class="study-art" href="hg2.html#species"><img src="assets/hg2/form-01960.webp" width="723" height="720" alt="垂幕囊体 / Medusa Sac" loading="lazy"><span><span class="zh">形态图鉴</span><span class="en">Specimen collection</span><svg class="icon " aria-hidden="true"><use href="#arrow"/></svg></span></a>
+  </div>
+</section>
+
+<section class="wrap chapter split" id="contact">
+  <div><p class="kicker">03 &nbsp; / &nbsp; <span class="zh">联系</span><span class="en">Get in touch</span></p>
+    <h2><span class="zh">联系我们</span><span class="en">Contact</span></h2><p><span class="zh">欢迎分享你的构筑，或来信聊聊媒体报道与合作。</span><span class="en">Share your builds with us, or get in touch for press and collaboration.</span></p>
+  </div>
+  <div class="addresses">
+    <a href="mailto:qianxi36355@gmail.com">qianxi36355@gmail.com <svg class="icon " aria-hidden="true"><use href="#out"/></svg></a>
+    <a href="https://x.com/TianyangStudio" target="_blank" rel="noopener">X · @TianyangStudio <svg class="icon " aria-hidden="true"><use href="#out"/></svg></a>
+    <a href="https://steamcommunity.com/app/5824250/discussions/" target="_blank" rel="noopener"><span class="zh">异构进化 2 · Steam 社区</span><span class="en">Hetero-Genesis 2 · Steam community</span><svg class="icon " aria-hidden="true"><use href="#out"/></svg></a>
+    <a href="https://steamcommunity.com/app/5014650/discussions/" target="_blank" rel="noopener"><span class="zh">异构进化 · Steam 社区</span><span class="en">Hetero-Genesis · Steam community</span><svg class="icon " aria-hidden="true"><use href="#out"/></svg></a>
+  </div>
+</section>
+</main>
+<dialog class="viewer" id="film" aria-labelledby="film-title">
+  <div class="dialog-bar"><strong id="film-title"><span class="zh">异构进化 2 · 宣传片</span><span class="en">Hetero-Genesis 2 · Trailer</span></strong>
+    <button class="close round" aria-label="关闭 / Close"><svg class="icon " aria-hidden="true"><use href="#close"/></svg></button>
+  </div>
+  <div class="player"></div>
+  <div class="dialog-bar"><span><span class="zh">视频由哔哩哔哩提供</span><span class="en">Video hosted by Bilibili</span></span>
+    <a href="https://www.bilibili.com/video/BV1fhCUztE37" target="_blank" rel="noopener"><span class="zh">前往 B 站观看</span><span class="en">Watch on Bilibili</span><svg class="icon " aria-hidden="true"><use href="#out"/></svg></a>
+  </div>
+</dialog>
+<footer><div class="wrap"><a href="./" class="brand"><img src="assets/studio/sun.svg" width="48" height="48" alt=""><span>TIANYANG<small>STUDIO</small></span></a>
+    <div class="legal"><span>© 2026 Tianyang Studio · 天阳工作室</span><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">闽ICP备2026043421号-1</a><a href="https://tianyangstudio.cn/privacy/"><span class="zh">隐私政策</span><span class="en">Privacy policy</span></a></div>
+    <a class="round top" href="#home" aria-label="回到顶部 / Back to top"><svg class="icon " aria-hidden="true"><use href="#arrow"/></svg></a>
+  </div></footer>
+</body>
+</html>
