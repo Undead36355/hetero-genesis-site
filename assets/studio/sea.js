@@ -170,7 +170,8 @@
       frame = last = 0;
       return;
     }
-    if (!attempted && image.naturalWidth) {
+    // Browsers expose the intrinsic size before the entire texture is available.
+    if (!attempted && image.complete && image.naturalWidth) {
       attempted = true;
       try { render = ocean(); } catch { render = null; }
       hero.dataset.renderer = render ? 'webgl2' : 'static';
