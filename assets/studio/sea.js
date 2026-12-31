@@ -103,9 +103,9 @@
           if (age < 2.7) {
             vec2 v = (uv-impulses[i].xy)*ar;
             float r = length(v), x = r-.32*age;
-            float wave = cos(x*118.)*exp(-abs(x)*29.-age*1.5);
-            bend += v/max(.012,r)*wave*.034;
-            light += wave*.22;
+            float wave = cos(x*82.)*exp(-abs(x)*25.-age*1.7);
+            bend += v/max(.012,r)*wave*.019;
+            light += max(wave,0.)*.085;
           }
         }
         vec2 p = uv*ar;

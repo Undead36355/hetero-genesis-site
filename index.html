@@ -6,7 +6,7 @@
   <title>Tianyang Studio — Independent Games</title>
   <meta name="description" content="Explore Hetero-Genesis 2 and Hetero-Genesis, the deep-sea games of Tianyang Studio.">
   <link rel="canonical" href="https://tianyangstudio.cn/">
-  <link rel="icon" href="assets/studio/sun.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/studio/LifeSun.svg" type="image/svg+xml">
   <meta name="theme-color" content="#06191e">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Tianyang Studio">
@@ -26,9 +26,9 @@
     document.title = root.lang === 'en' ? root.dataset.titleEn : root.dataset.titleZh;
   </script>
   <link rel="preload" href="assets/studio/cinzel.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/studio/portal.css?v=20261231">
-  <script defer src="assets/studio/portal.js?v=20261231"></script>
-  <script defer src="assets/studio/sea.js?v=20261231"></script>
+  <link rel="stylesheet" href="assets/studio/portal.css?v=20261231b">
+  <script defer src="assets/studio/portal.js?v=20261231b"></script>
+  <script defer src="assets/studio/sea.js?v=20261231b"></script>
 </head>
 <body class="studio">
 <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -44,7 +44,7 @@
 <a href="#main" class="skip"><span class="zh">跳到正文</span><span class="en">Skip to content</span></a>
 <header>
   <div class="bar">
-    <a class="brand" href="./" aria-label="天阳工作室 Tianyang Studio"><img src="assets/studio/sun.svg" width="48" height="48" alt=""><span>TIANYANG<small>STUDIO</small></span></a>
+    <a class="brand" href="./" aria-label="天阳工作室 Tianyang Studio"><img src="assets/studio/LifeSun.svg" width="48" height="48" alt=""><span>TIANYANG<small>STUDIO</small></span></a>
     <nav id="links" aria-label="导航 / Navigation">
       <a href="#home"><span class="zh">首页</span><span class="en">Home</span></a>
       <a href="#works"><span class="zh">游戏作品</span><span class="en">Games</span></a>
@@ -64,13 +64,27 @@
     <section class="slide sequel">
       <div class="specimen">
         <div class="dial" aria-hidden="true"></div>
-        <div class="float"><img src="assets/hg2/spindle.webp" width="1264" height="659" alt="翼膜梭体解剖图 / Cuttle Spindle cutaway" fetchpriority="high"></div>
+        <div class="float"><img src="assets/hg2/spindle.webp" width="1264" height="659" alt="翼膜梭体解剖图 / Cuttle Spindle cutaway" fetchpriority="high">
+          <svg class="anatomy" viewBox="0 0 720 375" fill="none" aria-hidden="true">
+            <defs>
+              <radialGradient id="amber"><stop stop-color="#ffec9d"/><stop offset="1" stop-color="#ff9e4a" stop-opacity="0"/></radialGradient>
+            </defs>
+            <g class="pulse" fill="url(#amber)">
+              <ellipse cx="374" cy="210" rx="32" ry="34"/>
+              <ellipse cx="465" cy="236" rx="32" ry="34"/>
+            </g>
+            <path class="supply" d="M300 132Q297 163 324 218C338 243 352 236 363 257S392 256 436 281Q452 289 459 278" stroke="#ffe7a4" stroke-width="2.5" stroke-linecap="round" pathLength="100"/>
+            <circle class="glint" r="3" cx="105" cy="113" fill="#fffcdc"/>
+            <path class="leader" d="M414 132 459 42" stroke="#f5ddaa"/>
+            <circle cx="414" cy="132" r="3.5" fill="#ffeac1" stroke="#865c2d"/>
+          </svg>
+        </div>
         <a class="callout" href="hg2.html#species"><span class="pin">+</span><span class="zh">翼膜梭体</span><span class="en">Cuttle Spindle</span><svg class="icon " aria-hidden="true"><use href="#out"/></svg></a>
       </div>
       <div class="copy">
         <p class="tag"><span class="zh">开发中</span><span class="en">In development</span> <i></i> PC &nbsp;/&nbsp; Steam</p>
         <h1><span class="zh">异构进化</span><span class="en">Hetero-<br>Genesis</span> <em>2</em></h1><div class="subtitle zh">Hetero-Genesis 2</div>
-        <p class="blurb"><span class="zh">亲手绘制身体，连接器官。带着一代代演化的生命，<br>探索一片不断变化的深海。</span><span class="en">Draw a body. Connect its organs. Return to a changing ocean with each new generation.</span></p>
+        <p class="blurb"><span class="zh">亲手绘制身体，连接器官。<br>让下一代潜入你未曾抵达的深海。</span><span class="en">Draw a body. Connect its organs. Return to a changing ocean with each new generation.</span></p>
         <div class="actions"><a class="button" href="hg2.html"><span class="zh">了解游戏</span><span class="en">Explore game</span><svg class="icon " aria-hidden="true"><use href="#arrow"/></svg></a><a class="trailer" data-film href="https://www.bilibili.com/video/BV1fhCUztE37" target="_blank" rel="noopener"><span class="play"><svg class="icon " aria-hidden="true"><use href="#play"/></svg></span><span class="zh">观看宣传片</span><span class="en">Watch trailer</span></a></div>
       </div>
       <a class="corner" href="https://store.steampowered.com/app/5824250/?utm_source=official_site&amp;utm_medium=web&amp;utm_content=studio" target="_blank" rel="noopener"><svg class="icon " aria-hidden="true"><use href="#steam"/></svg><span class="zh">加入 Steam 愿望单</span><span class="en">Wishlist on Steam</span><svg class="icon " aria-hidden="true"><use href="#out"/></svg></a>
@@ -98,7 +112,7 @@
   <h2><span class="zh">游戏作品</span><span class="en">Our games</span></h2>
   <div class="games">
     <article>
-      <a class="art film-art" data-film href="https://www.bilibili.com/video/BV1fhCUztE37" target="_blank" rel="noopener"><img src="assets/hg2/cover.webp" width="1232" height="706" alt="异构进化 2 / Hetero-Genesis 2" loading="lazy"><span class="play"><svg class="icon " aria-hidden="true"><use href="#play"/></svg></span><span class="film-label"><span class="zh">观看宣传片</span><span class="en">Watch trailer</span></span></a>
+      <a class="art film-art" data-film href="https://www.bilibili.com/video/BV1fhCUztE37" target="_blank" rel="noopener"><img src="assets/hg2/10-Bone-Labyrinth.webp" width="1920" height="1080" alt="异构进化 2 · 巨骨迷宫 / Hetero-Genesis 2 · Bone Labyrinth" loading="lazy"><span class="play"><svg class="icon " aria-hidden="true"><use href="#play"/></svg></span><span class="film-label"><span class="zh">观看宣传片</span><span class="en">Watch trailer</span></span></a>
       <p class="meta"><span class="zh">开发中 · 深海探索与演化</span><span class="en">In development · Ocean exploration</span></p>
       <h3><a href="hg2.html"><span class="zh">异构进化 2</span><span class="en">Hetero-Genesis 2</span></a></h3>
       <p><span class="zh">在工作台上画出身体，接通器官，潜入六大相连的海域。带着下一代故地重游，曾经挡住你的礁隙也许已经有了出路。</span><span class="en">Design a creature and explore six connected ocean regions. A narrow passage that stopped you on your first dive might be wide enough for your descendants.</span></p>
@@ -146,7 +160,7 @@
     <a href="https://www.bilibili.com/video/BV1fhCUztE37" target="_blank" rel="noopener"><span class="zh">前往 B 站观看</span><span class="en">Watch on Bilibili</span><svg class="icon " aria-hidden="true"><use href="#out"/></svg></a>
   </div>
 </dialog>
-<footer><div class="wrap"><a href="./" class="brand"><img src="assets/studio/sun.svg" width="48" height="48" alt=""><span>TIANYANG<small>STUDIO</small></span></a>
+<footer><div class="wrap"><a href="./" class="brand"><img src="assets/studio/LifeSun.svg" width="48" height="48" alt=""><span>TIANYANG<small>STUDIO</small></span></a>
     <div class="legal"><span>© 2026 Tianyang Studio · 天阳工作室</span><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">闽ICP备2026043421号-1</a><a href="https://tianyangstudio.cn/privacy/"><span class="zh">隐私政策</span><span class="en">Privacy policy</span></a></div>
     <a class="round top" href="#home" aria-label="回到顶部 / Back to top"><svg class="icon " aria-hidden="true"><use href="#arrow"/></svg></a>
   </div></footer>

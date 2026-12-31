@@ -18,7 +18,7 @@ All three pages load `assets/studio/sea.js`. A WebGL 2 layer refracts the origin
 
 The HG2 poster and trailer links open the [official Bilibili player](https://www.bilibili.com/video/BV1fhCUztE37). The iframe is created on demand with autoplay disabled and removed on close. The direct link remains available even if the iframe fails. No HG2 video file is hosted here.
 
-HG2 web images were exported from the following project materials.
+The gold LifeSun mark in the navigation, footer and favicon is the original Tianyang Studio SVG. HG2 web images were exported from the following project materials.
 
 - Steam capsule v2 from `MediaVault/03_steam_store_stills/steam-capsules-v2-en/`, including separate deep-sea and Cuttle Spindle layers.
 - Six evolved specimens from the 2026-12-31 in-engine captures in `Logs/M-Panthalassa/renaissance/round1-full/loop/alpha/`. WebP filenames retain the original frame numbers. Labels refer to their starting species.

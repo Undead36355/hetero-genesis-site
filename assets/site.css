@@ -169,7 +169,8 @@ details[open] .plus {transform: rotate(45deg)}
 .final-cta .eyebrow {justify-content: center}
 .final-cta .eyebrow::before {display: none}
 .final-cta .button {margin-top: 30px}
-footer {padding: 28px 0; display: flex; flex-wrap: wrap; gap: 20px; justify-content: space-between; color: var(--muted); font-size: 12px}
+.studio-home {display: inline-flex; align-items: center; gap: 7px}
+footer {align-items: center; padding: 28px 0; display: flex; flex-wrap: wrap; gap: 20px; justify-content: space-between; color: var(--muted); font-size: 12px}
 .load-error {margin: 20px; padding: 15px; border: 1px solid var(--gold)}
 
 @media (max-width: 1050px) {
@@ -220,7 +221,7 @@ footer {padding: 28px 0; display: flex; flex-wrap: wrap; gap: 20px; justify-cont
   .atlas-list {max-height: 190px}
   .contact-section {display: block; padding-bottom: 55px}
   .contact-links {margin-top: 24px}
-  footer {flex-direction: column; gap: 12px}
+  footer {align-items: flex-start; flex-direction: column; gap: 12px}
 }
 @media (max-width: 380px) {
   .brand img {width: 29px; height: 29px}
